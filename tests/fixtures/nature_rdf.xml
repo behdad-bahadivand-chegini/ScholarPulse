@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"
+         xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns="http://purl.org/rss/1.0/">
+  <channel rdf:about="http://feeds.example.org/journal/rss/current">
+    <title>Example Journal</title>
+    <link>http://feeds.example.org/journal/rss/current</link>
+    <description>A weekly science journal.</description>
+    <items>
+      <rdf:Seq>
+        <rdf:li rdf:resource="https://www.nature.com/articles/s41586-025-00001-1"/>
+        <rdf:li rdf:resource="https://www.nature.com/articles/d41586-025-00002-2"/>
+      </rdf:Seq>
+    </items>
+  </channel>
+  <item rdf:about="https://www.nature.com/articles/s41586-025-00001-1">
+    <title>Quantum error correction below threshold</title>
+    <link>https://www.nature.com/articles/s41586-025-00001-1</link>
+    <content:encoded><![CDATA[<p>Journal, Published online: 08 January 2025; <a href="https://doi.org/10.1038/x">doi:10.1038/x</a></p>A surface code memory operating below the error-correction threshold.]]></content:encoded>
+    <dc:title>Quantum error correction below threshold</dc:title>
+    <dc:identifier>doi:10.1038/s41586-025-00001-1</dc:identifier>
+    <dc:date>2025-01-08</dc:date>
+  </item>
+  <item rdf:about="https://www.nature.com/articles/d41586-025-00002-2">
+    <title>How AI is changing peer review &amp; publishing</title>
+    <link>https://www.nature.com/articles/d41586-025-00002-2</link>
+    <description>Editors weigh the &lt;b&gt;risks&lt;/b&gt; of large language models.</description>
+    <dc:date>2025-01-08</dc:date>
+  </item>
+</rdf:RDF>

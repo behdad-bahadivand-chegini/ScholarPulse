@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Example Tech Review</title>
+    <link>https://www.technologyreview.example/</link>
+    <description>News</description>
+    <item>
+      <title>The race to build AI chips</title>
+      <link>https://www.technologyreview.example/2025/01/07/ai-chips/?utm_source=rss</link>
+      <guid isPermaLink="false">https://www.technologyreview.example/?p=1001</guid>
+      <pubDate>Tue, 07 Jan 2025 12:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Chipmakers are racing &amp; spending billions.</p><p>Read more.</p>]]></description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://www.technologyreview.example/empty-title</link>
+    </item>
+  </channel>
+</rss>

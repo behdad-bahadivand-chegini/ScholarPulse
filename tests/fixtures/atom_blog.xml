@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Example Lab Blog</title>
+  <link href="https://lab.example.com/blog/"/>
+  <updated>2025-01-07T10:00:00Z</updated>
+  <id>https://lab.example.com/blog/</id>
+  <entry>
+    <title type="html">Scaling &lt;em&gt;reasoning&lt;/em&gt; in small models</title>
+    <link rel="alternate" href="https://lab.example.com/blog/scaling-reasoning/?utm_source=rss&amp;utm_medium=feed"/>
+    <id>tag:lab.example.com,2025:blog/1</id>
+    <updated>2025-01-07T10:00:00Z</updated>
+    <published>2025-01-07T09:00:00Z</published>
+    <author><name>Lab Team</name></author>
+    <summary type="html">&lt;p&gt;We show that &lt;b&gt;small models&lt;/b&gt; can reason.&lt;/p&gt;&lt;script&gt;alert(1)&lt;/script&gt;</summary>
+  </entry>
+  <entry>
+    <title>A new open dataset for speech</title>
+    <link rel="alternate" href="https://lab.example.com/blog/speech-dataset/"/>
+    <id>tag:lab.example.com,2025:blog/2</id>
+    <updated>2025-01-06T10:00:00Z</updated>
+    <content type="html">&lt;p&gt;Ten thousand hours of multilingual speech.&lt;/p&gt;</content>
+  </entry>
+</feed>

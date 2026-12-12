@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Hacker News: Front Page</title>
+    <link>https://news.ycombinator.com/</link>
+    <description>Hacker News RSS</description>
+    <item>
+      <title>Sparse Retrieval Agents for Long-Horizon Planning</title>
+      <description><![CDATA[<p>Article URL: <a href="https://arxiv.org/abs/2501.00001v2">https://arxiv.org/abs/2501.00001v2</a></p><p>Comments URL: <a href="https://news.ycombinator.com/item?id=42000001">https://news.ycombinator.com/item?id=42000001</a></p><p>Points: 250</p><p># Comments: 80</p>]]></description>
+      <pubDate>Tue, 07 Jan 2025 15:00:00 +0000</pubDate>
+      <link>https://arxiv.org/abs/2501.00001v2</link>
+      <dc:creator>someone</dc:creator>
+      <comments>https://news.ycombinator.com/item?id=42000001</comments>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=42000001</guid>
+    </item>
+    <item>
+      <title>Show HN: A tiny database in Rust</title>
+      <description><![CDATA[<p>Article URL: <a href="https://github.com/example/tinydb">https://github.com/example/tinydb</a></p><p>Points: 130</p>]]></description>
+      <pubDate>Tue, 07 Jan 2025 16:00:00 +0000</pubDate>
+      <link>https://github.com/example/tinydb</link>
+      <comments>https://news.ycombinator.com/item?id=42000002</comments>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=42000002</guid>
+    </item>
+  </channel>
+</rss>

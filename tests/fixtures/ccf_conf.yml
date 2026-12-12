@@ -1,0 +1,28 @@
+- title: EXCONF
+  description: Example Conference on Artificial Intelligence
+  sub: AI
+  rank:
+    ccf: A
+    core: A*
+    thcpl: N
+  dblp: exconf
+  confs:
+    - year: 2024
+      id: exconf24
+      link: https://exconf.example.org/2024/
+      timeline:
+        - deadline: '2023-08-15 23:59:59'
+      timezone: UTC-12
+      date: February 1-4, 2024
+      place: Old City
+    - year: 2025
+      id: exconf25
+      link: https://exconf.example.org/2025/
+      timeline:
+        - abstract_deadline: '2025-02-01 23:59:59'
+          deadline: '2025-02-08 23:59:59'
+          comment: 'Main track'
+        - deadline: TBD
+      timezone: UTC-12
+      date: July 1-4, 2025
+      place: New City

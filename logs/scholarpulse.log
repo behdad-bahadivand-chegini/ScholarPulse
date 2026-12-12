@@ -1,0 +1,191 @@
+2026-12-12 17:03:23,036 INFO    scholarpulse: ScholarPulse 1.0.0 starting
+2026-12-12 17:03:25,103 INFO    scholarpulse: [ OK ] Ollama reachable at http://localhost:11434 (4 models)
+2026-12-12 17:03:25,103 INFO    scholarpulse: [FAIL] model nomic-embed-text is not pulled. Run:  ollama pull nomic-embed-text
+2026-12-12 17:03:25,103 INFO    scholarpulse: [INFO] 20 of 20 sources enabled, 5 interests, time zone Asia/Tehran
+2026-12-12 17:03:25,139 INFO    scholarpulse: page ready at http://localhost:8765/ - press Ctrl+C to stop
+2026-12-12 17:03:25,217 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET / HTTP/1.1" 200 -
+2026-12-12 17:03:25,228 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /style.css HTTP/1.1" 200 -
+2026-12-12 17:03:25,228 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /app.js HTTP/1.1" 200 -
+2026-12-12 17:03:25,251 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:03:25,251 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:03:30,265 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:03:30,265 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:03:35,275 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:03:35,277 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:03:39,343 INFO    scholarpulse.collector: source arxiv_cs.AI: 260 items (260 new, 0 merged)
+2026-12-12 17:03:39,860 INFO    scholarpulse.collector: source arxiv_cs.LG: 0 items (0 new, 0 merged)
+2026-12-12 17:03:40,289 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:03:40,289 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:03:42,638 INFO    scholarpulse.collector: source arxiv_cs.CL: 0 items (0 new, 0 merged)
+2026-12-12 17:03:45,299 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:03:45,299 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:03:45,519 INFO    scholarpulse.collector: source arxiv_cs.CV: 0 items (0 new, 0 merged)
+2026-12-12 17:03:48,655 INFO    scholarpulse.collector: source arxiv_cs.SE: 0 items (0 new, 0 merged)
+2026-12-12 17:03:50,310 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:03:50,310 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:03:51,609 INFO    scholarpulse.collector: source arxiv_cs.CR: 0 items (0 new, 0 merged)
+2026-12-12 17:03:55,323 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:03:55,324 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:03:55,366 INFO    scholarpulse.collector: source hf_daily: 50 items (50 new, 9 merged)
+2026-12-12 17:04:00,336 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:04:00,337 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:04:05,343 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:04:05,344 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:04:10,349 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:04:10,350 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:04:15,354 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:04:15,355 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:04:19,698 DEBUG   scholarpulse.sources.http: retrying https://hnrss.org/frontpage?points=100 after ReadTimeout in 2.1s
+2026-12-12 17:04:20,360 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:04:20,360 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:04:25,365 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:04:25,366 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:04:29,521 INFO    scholarpulse.collector: source hn_frontpage: 18 items (18 new, 0 merged)
+2026-12-12 17:04:30,376 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:04:30,376 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:04:32,856 INFO    scholarpulse.collector: source mit_tech_review: 10 items (10 new, 0 merged)
+2026-12-12 17:04:35,386 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:04:35,386 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:04:36,897 INFO    scholarpulse.collector: source ieee_spectrum: 30 items (30 new, 0 merged)
+2026-12-12 17:04:40,089 INFO    scholarpulse.collector: source quanta: 5 items (5 new, 0 merged)
+2026-12-12 17:04:40,397 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:04:40,397 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:04:44,038 INFO    scholarpulse.collector: source nature: 75 items (75 new, 0 merged)
+2026-12-12 17:04:45,408 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:04:45,408 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:04:49,389 INFO    scholarpulse.collector: source mit_news_ai: 50 items (50 new, 0 merged)
+2026-12-12 17:04:50,418 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:04:50,418 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:04:52,765 WARNING scholarpulse.collector: source google_research failed: HTTP 403
+2026-12-12 17:04:55,431 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:04:55,432 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:04:59,244 INFO    scholarpulse.collector: source deepmind: 100 items (100 new, 0 merged)
+2026-12-12 17:05:00,442 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:05:00,442 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:05:05,454 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:05:05,454 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:05:06,894 INFO    scholarpulse.collector: source microsoft_research: 10 items (10 new, 0 merged)
+2026-12-12 17:05:10,470 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:05:10,470 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:05:12,135 INFO    scholarpulse.collector: source openai: 1459 items (1457 new, 1 merged)
+2026-12-12 17:05:13,510 INFO    scholarpulse.collector: source hf_blog: 937 items (937 new, 0 merged)
+2026-12-12 17:05:15,481 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:05:15,481 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:05:20,486 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:05:20,487 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:05:25,492 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:05:25,493 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:05:30,497 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:05:30,498 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:05:35,503 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:05:35,503 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:05:40,508 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:05:40,508 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:05:45,514 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:05:45,514 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:05:46,878 INFO    scholarpulse.collector: source conference_deadlines: 2 items (2 new, 0 merged)
+2026-12-12 17:05:46,887 WARNING scholarpulse.pipeline: AI stages skipped (items wait for the next cycle): model not found: {"error":"model \"nomic-embed-text\" not found, try pulling it first"}
+2026-12-12 17:05:46,888 INFO    scholarpulse.pipeline: cycle: 18 sources ok, 1 failed, 3004 new items -> 2994 new stories, 0 shown
+2026-12-12 17:05:50,525 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:05:50,525 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:06:09,578 INFO    scholarpulse: shutting down ...
+2026-12-12 17:06:09,933 INFO    scholarpulse: stopped
+2026-12-12 17:06:53,282 INFO    scholarpulse: ScholarPulse 1.0.0 starting
+2026-12-12 17:06:55,344 INFO    scholarpulse: [ OK ] Ollama reachable at http://localhost:11434 (4 models)
+2026-12-12 17:06:55,344 INFO    scholarpulse: [FAIL] model nomic-embed-text is not pulled. Run:  ollama pull nomic-embed-text
+2026-12-12 17:06:55,344 INFO    scholarpulse: [INFO] 20 of 20 sources enabled, 5 interests, time zone Asia/Tehran
+2026-12-12 17:06:55,351 INFO    scholarpulse: page ready at http://localhost:8765/ - press Ctrl+C to stop
+2026-12-12 17:06:55,432 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET / HTTP/1.1" 200 -
+2026-12-12 17:06:55,442 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /style.css HTTP/1.1" 200 -
+2026-12-12 17:06:55,443 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /app.js HTTP/1.1" 200 -
+2026-12-12 17:06:55,480 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:06:55,481 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:06:57,415 WARNING scholarpulse.pipeline: AI stages skipped (items wait for the next cycle): model not found: {"error":"model \"nomic-embed-text\" not found, try pulling it first"}
+2026-12-12 17:06:57,415 INFO    scholarpulse.pipeline: cycle: 0 sources ok, 0 failed, 0 new items -> 0 new stories, 0 shown
+2026-12-12 17:07:01,343 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:07:01,345 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:07:19,602 INFO    scholarpulse: shutting down ...
+2026-12-12 17:07:19,758 INFO    scholarpulse: stopped
+2026-12-12 17:20:48,293 INFO    scholarpulse: ScholarPulse 1.0.0 starting
+2026-12-12 17:20:50,370 INFO    scholarpulse: [ OK ] Ollama reachable at http://localhost:11434 (6 models)
+2026-12-12 17:20:50,370 INFO    scholarpulse: [FAIL] model Qwen3-4B-GGUF is not pulled. Run:  ollama pull Qwen3-4B-GGUF
+2026-12-12 17:20:50,370 INFO    scholarpulse: [FAIL] model nomic-embed-text is not pulled. Run:  ollama pull nomic-embed-text
+2026-12-12 17:20:50,370 INFO    scholarpulse: [INFO] 20 of 20 sources enabled, 5 interests, time zone Asia/Tehran
+2026-12-12 17:20:50,376 INFO    scholarpulse: page ready at http://localhost:8765/ - press Ctrl+C to stop
+2026-12-12 17:20:50,457 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET / HTTP/1.1" 200 -
+2026-12-12 17:20:50,469 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /style.css HTTP/1.1" 200 -
+2026-12-12 17:20:50,470 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /app.js HTTP/1.1" 200 -
+2026-12-12 17:20:50,488 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:20:50,488 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:20:52,425 WARNING scholarpulse.pipeline: AI stages skipped (items wait for the next cycle): model not found: {"error":"model \"nomic-embed-text\" not found, try pulling it first"}
+2026-12-12 17:20:52,426 INFO    scholarpulse.pipeline: cycle: 0 sources ok, 0 failed, 0 new items -> 0 new stories, 0 shown
+2026-12-12 17:20:55,494 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:20:55,494 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:21:50,977 INFO    scholarpulse: shutting down ...
+2026-12-12 17:21:51,480 INFO    scholarpulse: stopped
+2026-12-12 17:26:59,086 INFO    scholarpulse: ScholarPulse 1.0.0 starting
+2026-12-12 17:27:01,125 INFO    scholarpulse: [ OK ] Ollama reachable at http://localhost:11434 (6 models)
+2026-12-12 17:27:01,126 INFO    scholarpulse: [ OK ] models present: hf.co/Qwen/Qwen3-4B-GGUF:Q4_K_M, hf.co/nomic-ai/nomic-embed-text-v1.5-GGUF:Q4_K_M
+2026-12-12 17:27:01,126 INFO    scholarpulse: [INFO] 20 of 20 sources enabled, 5 interests, time zone Asia/Tehran
+2026-12-12 17:27:01,133 INFO    scholarpulse: page ready at http://localhost:8765/ - press Ctrl+C to stop
+2026-12-12 17:27:01,208 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET / HTTP/1.1" 200 -
+2026-12-12 17:27:01,217 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /style.css HTTP/1.1" 200 -
+2026-12-12 17:27:01,218 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /app.js HTTP/1.1" 200 -
+2026-12-12 17:27:01,237 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:27:01,237 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:27:06,247 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:27:06,247 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:27:11,260 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:27:11,260 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:27:16,274 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:27:16,274 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:27:21,285 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:27:21,285 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:27:26,307 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:27:26,307 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:27:31,318 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:27:31,318 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:27:35,294 INFO    scholarpulse.pipeline: cycle: 0 sources ok, 0 failed, 0 new items -> 0 new stories, 0 shown
+2026-12-12 17:27:36,329 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:27:36,330 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:28:06,347 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:28:06,349 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:28:27,521 DEBUG   scholarpulse.web: ui 127.0.0.1 - "POST /api/seen HTTP/1.1" 200 -
+2026-12-12 17:28:36,365 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:28:36,367 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:28:50,087 INFO    scholarpulse: shutting down ...
+2026-12-12 17:28:50,540 INFO    scholarpulse: stopped
+2026-12-12 17:29:14,772 INFO    scholarpulse: ScholarPulse 1.0.0 starting
+2026-12-12 17:29:16,793 INFO    scholarpulse: [ OK ] Ollama reachable at http://localhost:11434 (6 models)
+2026-12-12 17:29:16,793 INFO    scholarpulse: [ OK ] models present: hf.co/Qwen/Qwen3-4B-GGUF:Q4_K_M, hf.co/nomic-ai/nomic-embed-text-v1.5-GGUF:Q4_K_M
+2026-12-12 17:29:16,793 INFO    scholarpulse: [INFO] 20 of 20 sources enabled, 5 interests, time zone Asia/Tehran
+2026-12-12 17:29:16,800 INFO    scholarpulse: page ready at http://localhost:8765/ - press Ctrl+C to stop
+2026-12-12 17:29:16,873 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET / HTTP/1.1" 200 -
+2026-12-12 17:29:16,882 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /style.css HTTP/1.1" 200 -
+2026-12-12 17:29:16,883 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /app.js HTTP/1.1" 200 -
+2026-12-12 17:29:16,901 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:29:16,901 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:29:21,920 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:29:21,921 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:29:26,934 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:29:26,934 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:29:28,712 INFO    scholarpulse.pipeline: cycle: 0 sources ok, 0 failed, 0 new items -> 0 new stories, 2 shown
+2026-12-12 17:29:31,950 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:29:31,951 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:29:43,900 DEBUG   scholarpulse.web: ui 127.0.0.1 - "POST /api/refresh HTTP/1.1" 200 -
+2026-12-12 17:29:43,911 INFO    scholarpulse.pipeline: cycle: 0 sources ok, 0 failed, 0 new items -> 0 new stories, 0 shown
+2026-12-12 17:29:45,407 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:30:01,784 DEBUG   scholarpulse.web: ui 127.0.0.1 - "POST /api/refresh HTTP/1.1" 200 -
+2026-12-12 17:30:01,794 INFO    scholarpulse.pipeline: cycle: 0 sources ok, 0 failed, 0 new items -> 0 new stories, 0 shown
+2026-12-12 17:30:01,960 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:30:01,961 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:30:03,290 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:30:29,026 DEBUG   scholarpulse.web: ui 127.0.0.1 - "POST /api/seen HTTP/1.1" 200 -
+2026-12-12 17:30:30,728 DEBUG   scholarpulse.web: ui 127.0.0.1 - "POST /api/refresh HTTP/1.1" 200 -
+2026-12-12 17:30:30,738 INFO    scholarpulse.pipeline: cycle: 0 sources ok, 0 failed, 0 new items -> 0 new stories, 0 shown
+2026-12-12 17:30:31,978 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:30:31,981 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/items HTTP/1.1" 200 -
+2026-12-12 17:30:32,241 DEBUG   scholarpulse.web: ui 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-12-12 17:30:41,110 DEBUG   scholarpulse.web: ui 127.0.0.1 - "POST /api/seen HTTP/1.1" 200 -
+2026-12-12 17:31:00,698 INFO    scholarpulse: shutting down ...
+2026-12-12 17:31:00,934 INFO    scholarpulse: stopped

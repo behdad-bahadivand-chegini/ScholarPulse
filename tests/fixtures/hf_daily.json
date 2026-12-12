@@ -1,0 +1,14 @@
+[
+  {"paper": {"id": "2501.00001", "authors": [{"_id": "a1", "name": "Ada Example"}, {"_id": "a2", "name": "Bo Sample"}],
+             "publishedAt": "2025-01-06T00:00:00.000Z", "submittedOnDailyAt": "2025-01-07T00:00:00.000Z",
+             "title": "Sparse Retrieval Agents for Long-Horizon Planning",
+             "summary": "We study retrieval-augmented language agents that plan over long horizons.",
+             "upvotes": 42},
+   "publishedAt": "2025-01-06T00:00:00.000Z", "title": "Sparse Retrieval Agents for Long-Horizon Planning",
+   "numComments": 3},
+  {"paper": {"id": "2501.00099", "authors": [], "title": "Video World Models",
+             "summary": "A world model trained on video.", "upvotes": "7"},
+   "title": "Video World Models"},
+  {"paper": {"id": "", "title": "missing id"}},
+  "garbage"
+]

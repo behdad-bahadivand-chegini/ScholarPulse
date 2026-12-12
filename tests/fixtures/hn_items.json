@@ -1,0 +1,6 @@
+[
+  {"by": "someone", "descendants": 80, "id": 42000001, "score": 250, "time": 1736262000, "title": "Sparse Retrieval Agents for Long-Horizon Planning", "type": "story", "url": "https://arxiv.org/abs/2501.00001v2"},
+  {"by": "asker", "id": 42000003, "score": 150, "time": 1736262000, "title": "Ask HN: How do you read papers?", "type": "story", "text": "<p>Curious &amp; asking.</p>"},
+  {"by": "low", "id": 42000004, "score": 40, "time": 1736262000, "title": "Low score story", "type": "story", "url": "https://example.com/low"},
+  {"by": "job", "id": 42000005, "score": 500, "time": 1736262000, "title": "Company is hiring", "type": "job", "url": "https://example.com/job"}
+]

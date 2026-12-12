@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ScholarPulse</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M5 17h5l3-8 5 15 3-7h6' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M5 17h5l3-8 5 15 3-7h6"/></svg>
+      <span>ScholarPulse</span>
+    </div>
+    <div class="status" id="status">Loading…</div>
+    <div class="actions">
+      <button id="refresh" type="button">Check now</button>
+      <button id="markall" type="button" class="secondary">Mark all read</button>
+    </div>
+  </header>
+
+  <div id="banner" class="banner" hidden></div>
+
+  <nav class="filters">
+    <div class="tabs" role="tablist" id="tabs">
+      <button role="tab" data-cat="all" aria-selected="true">All <span class="count" data-count="all"></span></button>
+      <button role="tab" data-cat="paper">Papers <span class="count" data-count="paper"></span></button>
+      <button role="tab" data-cat="news">News <span class="count" data-count="news"></span></button>
+      <button role="tab" data-cat="research_blog">Research blogs <span class="count" data-count="research_blog"></span></button>
+      <button role="tab" data-cat="deadline">Deadlines <span class="count" data-count="deadline"></span></button>
+    </div>
+    <div class="tools">
+      <label class="toggle"><input type="checkbox" id="unread"> Unread only</label>
+      <input type="search" id="search" placeholder="Search titles and summaries" aria-label="Search">
+    </div>
+  </nav>
+
+  <main id="list" class="list" aria-live="polite"></main>
+  <p id="empty" class="empty" hidden></p>
+
+  <div id="toasts" class="toasts" aria-live="assertive"></div>
+
+  <template id="card-tpl">
+    <article class="card">
+      <div class="meta">
+        <span class="cat"></span>
+        <span class="sources"></span>
+        <span class="date"></span>
+        <span class="badges"></span>
+      </div>
+      <h2 class="title"><a target="_blank" rel="noopener noreferrer"></a></h2>
+      <p class="summary" dir="auto"></p>
+      <p class="reason" dir="auto"></p>
+      <div class="links"></div>
+    </article>
+  </template>
+
+  <script src="/app.js"></script>
+</body>
+</html>

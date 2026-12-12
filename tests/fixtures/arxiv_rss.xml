@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>cs.AI updates on arXiv.org</title>
+    <link>http://rss.arxiv.org/rss/cs.AI</link>
+    <description>cs.AI updates on the arXiv.org e-print archive.</description>
+    <item>
+      <title>Sparse Retrieval Agents for Long-Horizon Planning</title>
+      <link>https://arxiv.org/abs/2501.00001</link>
+      <description>arXiv:2501.00001v1 Announce Type: new 
+Abstract: We study retrieval-augmented language agents that plan over long horizons. Our method uses sparse memory. Experiments show strong gains on web navigation benchmarks.</description>
+      <guid isPermaLink="false">oai:arXiv.org:2501.00001v1</guid>
+      <category>cs.AI</category>
+      <pubDate>Mon, 06 Jan 2025 00:00:00 -0500</pubDate>
+      <arxiv:announce_type>new</arxiv:announce_type>
+      <dc:creator>Ada Example, Bo Sample</dc:creator>
+    </item>
+    <item>
+      <title>Diffusion Models for Protein Design</title>
+      <link>https://arxiv.org/abs/2501.00002</link>
+      <description>arXiv:2501.00002v1 Announce Type: cross 
+Abstract: A diffusion model generates protein backbones conditioned on function.</description>
+      <guid isPermaLink="false">oai:arXiv.org:2501.00002v1</guid>
+      <category>cs.AI</category>
+      <category>q-bio.BM</category>
+      <pubDate>Mon, 06 Jan 2025 00:00:00 -0500</pubDate>
+      <arxiv:announce_type>cross</arxiv:announce_type>
+      <dc:creator>Cy Person</dc:creator>
+    </item>
+    <item>
+      <title>An Old Paper, Revised</title>
+      <link>https://arxiv.org/abs/2401.00003</link>
+      <description>arXiv:2401.00003v2 Announce Type: replace 
+Abstract: Revised version.</description>
+      <guid isPermaLink="false">oai:arXiv.org:2401.00003v2</guid>
+      <pubDate>Mon, 06 Jan 2025 00:00:00 -0500</pubDate>
+      <arxiv:announce_type>replace</arxiv:announce_type>
+      <dc:creator>Old Author</dc:creator>
+    </item>
+    <item>
+      <title>Another Revised Cross-list</title>
+      <link>https://arxiv.org/abs/2401.00004</link>
+      <description>arXiv:2401.00004v3 Announce Type: replace-cross 
+Abstract: Revised cross-list.</description>
+      <guid isPermaLink="false">oai:arXiv.org:2401.00004v3</guid>
+      <pubDate>Mon, 06 Jan 2025 00:00:00 -0500</pubDate>
+      <arxiv:announce_type>replace-cross</arxiv:announce_type>
+      <dc:creator>Old Author</dc:creator>
+    </item>
+  </channel>
+</rss>
