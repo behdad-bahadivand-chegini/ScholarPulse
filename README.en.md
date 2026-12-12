@@ -32,7 +32,7 @@ All AI-related operations, including text embeddings, semantic relevance analysi
 The primary models are:
 
 - `nomic-embed-text`: Generates semantic text embeddings.
-- `qwen2.5:7b`: Evaluates research relevance and generates summaries.
+- `Qwen3-4B`: Evaluates research relevance and generates summaries.
 - `qwen2.5:14b`: An optional alternative for more capable, but generally slower, LLM evaluation.
 
 The system does not depend on paid cloud AI APIs or external AI accounts. Research content is processed locally rather than being submitted to cloud-based language models.
