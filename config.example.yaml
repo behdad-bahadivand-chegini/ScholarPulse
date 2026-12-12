@@ -1,0 +1,186 @@
+# ScholarPulse configuration. Copy to config.yaml and edit.
+
+contact_email: your.name@university.ac.ir   # sent in the User-Agent so feed owners can reach you
+timezone: Asia/Tehran
+data_dir: data          # SQLite database, lock file, exports, eval results
+log_dir: logs           # rotating log file scholarpulse.log
+log_level: INFO
+
+http:
+  # null = use the system/environment proxy (e.g. a VPN client's system proxy)
+  # "direct" = ignore system proxies
+  # or an explicit proxy such as "http://127.0.0.1:10809"
+  proxy: null
+  timeout_seconds: 20
+  retries: 3
+  backoff_base_seconds: 2
+  min_host_interval_seconds: 3      # never less than 3
+  robots_ttl_hours: 24
+
+ollama:
+  base_url: http://localhost:11434
+  llm_model: qwen2.5:7b             # qwen2.5:14b also fits in 16 GB VRAM (slower)
+  embed_model: nomic-embed-text
+  timeout_seconds: 180
+  num_ctx: 4096
+  temperature: 0.1
+  keep_alive: 30m
+  embed_batch_size: 32
+
+ui:
+  host: 127.0.0.1         # only this computer can open the page
+  port: 8765              # page address: http://localhost:8765
+  open_browser: true      # open the page when ScholarPulse starts
+  poll_seconds: 30        # how often the page looks for new items
+  max_items: 300
+  keep_days: 30           # older items drop off the page
+
+pipeline:
+  cycle_minutes: 15                 # how often due sources are checked and items processed
+  semantic_dedupe_threshold: 0.92   # cosine at which two stories are merged
+  dedupe_window_days: 7
+  prefilter_threshold: 0.55         # nomic-embed-text cosine; tune with `export` + `eval`
+  max_candidates_per_cycle: 20      # sent to the LLM judge per cycle
+  candidate_max_age_hours: 48
+  initial_items: 10                 # items on the page after the very first run
+  judge_max_attempts: 3
+  source_failure_threshold: 3       # after this many failures in a row a source is polled less often
+  source_max_backoff_factor: 16
+
+# The person ScholarPulse reads for (you).
+reader:
+  role: "computer science researcher (NLP and machine learning)"
+  interests:                        # short phrases work best
+    - large language models and their evaluation
+    - retrieval-augmented generation
+    - AI agents and tool use
+    - natural language processing for low-resource languages such as Persian
+    - computer vision and image generation
+  categories: [paper, news, research_blog, deadline]
+  min_score: 6                      # AI score 1-10; lower-scoring items are not shown
+  highlight_score: 8                # items at or above get a "Top pick" badge
+
+# Sources: only official feeds/APIs, never full article pages.
+# type: rss | json_api | yaml_github     category: paper | news | research_blog | deadline
+# group: sources in one group count as one source when a story is boosted for being multi-source.
+sources:
+  # --- papers --------------------------------------------------------------
+  - name: arxiv
+    type: rss
+    url: https://rss.arxiv.org/rss/{cat}      # one feed per category below
+    category: paper
+    parser: arxiv
+    interval_minutes: 360                      # arXiv announces once per weekday
+    options:
+      categories: [cs.AI, cs.LG, cs.CL, cs.CV, cs.SE, cs.CR]
+
+  - name: hf_daily
+    type: json_api
+    url: https://huggingface.co/api/daily_papers
+    category: paper
+    parser: hf_daily
+    interval_minutes: 180
+
+  # --- news ----------------------------------------------------------------
+  - name: hn_frontpage
+    type: rss
+    url: https://hnrss.org/frontpage?points=100
+    category: news
+    parser: hnrss
+    group: hackernews
+    interval_minutes: 60
+
+  - name: hn_api
+    type: json_api
+    url: https://hacker-news.firebaseio.com/v0/topstories.json
+    category: news
+    parser: hn_firebase
+    group: hackernews
+    fallback_for: hn_frontpage                 # only used while hn_frontpage is failing
+    interval_minutes: 60
+    options: {top_n: 30, min_score: 100}
+
+  - name: mit_tech_review
+    type: rss
+    url: https://www.technologyreview.com/feed/
+    category: news
+    interval_minutes: 120
+
+  - name: ieee_spectrum
+    type: rss
+    url: https://spectrum.ieee.org/feeds/feed.rss
+    category: news
+    interval_minutes: 120
+
+  - name: quanta
+    type: rss
+    url: https://www.quantamagazine.org/feed/
+    category: news
+    interval_minutes: 240
+
+  - name: nature
+    type: rss                                  # RSS 1.0 / RDF
+    url: https://www.nature.com/nature.rss
+    category: news
+    interval_minutes: 240
+
+  - name: mit_news_ai
+    type: rss
+    url: https://news.mit.edu/rss/topic/artificial-intelligence2
+    category: news
+    interval_minutes: 240
+
+  # --- research labs ---------------------------------------------------------
+  - name: google_research
+    type: rss
+    url: https://research.google/blog/rss/
+    category: research_blog
+    interval_minutes: 240
+
+  - name: deepmind
+    type: rss
+    url: https://deepmind.google/blog/rss.xml
+    category: research_blog
+    interval_minutes: 240
+
+  - name: microsoft_research
+    type: rss
+    url: https://www.microsoft.com/en-us/research/feed/
+    category: research_blog
+    interval_minutes: 240
+
+  - name: openai
+    type: rss
+    url: https://openai.com/news/rss.xml
+    category: research_blog
+    interval_minutes: 240
+
+  - name: hf_blog
+    type: rss
+    url: https://huggingface.co/blog/feed.xml
+    category: research_blog
+    interval_minutes: 240
+
+  # --- opportunities -----------------------------------------------------------
+  - name: conference_deadlines
+    type: yaml_github
+    url: https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/{file}
+    category: deadline
+    interval_minutes: 720
+    options:
+      timezone: Asia/Tehran
+      reminder_days: [30, 7, 2]
+      urgent_days: [7, 2]
+      include_abstract_deadlines: true
+      files:
+        - AI/aaai.yml
+        - AI/ijcai.yml
+        - AI/nips.yml        # NeurIPS
+        - AI/icml.yml
+        - AI/iclr.yml
+        - AI/cvpr.yml
+        - AI/iccv.yml
+        - AI/acl.yml
+        - AI/emnlp.yml
+        - SE/icse.yml
+        - SC/ccs.yml
