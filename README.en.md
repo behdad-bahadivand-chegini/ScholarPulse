@@ -5,6 +5,8 @@
 # ScholarPulse
 ## A Local Intelligent Agent for Research Monitoring and Prioritization
 
+[Research note](paper/article.md) · [PDF](paper/ScholarPulse.pdf) · [Reproduction and results](paper/)
+
 **ScholarPulse** is a locally running research monitoring system designed to collect, analyze, and prioritize scientific publications and research-related information automatically.
 
 The application continuously monitors multiple research sources, including arXiv, Hugging Face Daily Papers, Hacker News, scientific publications, research laboratory blogs, and conference deadlines.
